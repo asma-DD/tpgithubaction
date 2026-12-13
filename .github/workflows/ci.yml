@@ -13,6 +13,7 @@ jobs:
 
       - name: Verifier le fichier HTML
         run: test -f index.html
-
+      - name: Verifier le fichier HTML
+        run: test -f nano.html
       - name: Afficher un message
         run: echo "Le projet fonctionne !"
